@@ -1,0 +1,10 @@
+Sons usados pelo DayNightMod (tocados dentro do jogo; pode trocar por outros MP3 com o mesmo nome)
+
+rain.mp3
+  O som de chuva que você mandou ("10 minutos de som de chuva para dormir e estudar"),
+  com o volume equilibrado e o fim emendado no começo para repetir sem corte.
+
+thunder1.mp3 / thunder2.mp3 (thunder2 = mesmo som mais grave)
+  Original: "Thunder 01.ogg" - autor: Amuzujoe - licença CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Thunder_01.ogg
+  https://creativecommons.org/licenses/by-sa/4.0/
